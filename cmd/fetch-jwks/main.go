@@ -35,7 +35,7 @@ func (i *issuerFlag) Set(value string) error {
 func main() {
 	flag.Usage = func() {
 		fmt.Fprintf(flag.CommandLine.Output(), "Usage of %s:\n", os.Args[0])
-		fmt.Fprintf(flag.CommandLine.Output(), "\nStandard: https://zenodo.org/records/18392301\n\n")
+		fmt.Fprintf(flag.CommandLine.Output(), "\nFetches JWKS files into a local cache (following the https://zenodo.org/records/18392301 standard)\n\n")
 		flag.PrintDefaults()
 	}
 
